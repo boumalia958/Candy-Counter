@@ -49,7 +49,7 @@ const I18N = {
     shop_down: "Oups, la boutique ne répond pas. Réessayez dans un instant.",
     action_failed: "Action impossible pour le moment.", pick_date_first: "Choisissez d'abord une date de retrait.",
     order_confirmed: (id) => `Réservation confirmée — commande ${id}`,
-    empty_cart: "Votre panier est vide.", remove: "Retirer", remove_title: T().remove_title, add: "Ajouter",
+    empty_cart: "Votre panier est vide.", remove: "Retirer", remove_title: "Retirer du panier", add: "Ajouter",
     allergens: "Allergènes", contains: "Contient", no_allergen: "Aucun allergène déclaré",
     traces: "Traces", unknown_allergens: "information non disponible", out_of_stock: "Rupture de stock",
     stock: "Stock", aisle: "Allée", pickup_ok: "Retrait possible", pickup_ko: "Retrait indisponible",
@@ -270,7 +270,7 @@ function renderCart(cart) {
       ul.append(el("li", {},
         el("span", {}, el("span", { class: "qty", text: `${l.quantity} × ` }), l.name),
         el("span", {}, l.line_total, " ",
-          el("button", { class: "link", type: "button", title: "Retirer du panier",
+          el("button", { class: "link", type: "button", title: T().remove_title,
             onclick: () => doAction("/cart/remove", { product_id: l.product_id }) }, T().remove))));
     }
   }
