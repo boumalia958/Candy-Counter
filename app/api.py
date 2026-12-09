@@ -19,6 +19,15 @@ from app.session import SessionStore
 from app.shop import Shop, ensure_data
 
 Lang = Literal["fr", "en"] | None
+class NoCacheStaticFiles(StaticFiles):
+    """Interface locale en développement : le navigateur revalide toujours (jamais de JS périmé)."""
+
+    async def get_response(self, path, scope):
+        response = await super().get_response(path, scope)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
+
 SESSION_ID = Field(default=None, pattern=r"^[A-Za-z0-9_-]{1,64}$")
 
 
@@ -107,6 +116,6 @@ def create_app(
         return service.trace(session_id, turn)
 
     if settings.WEB_DIR.exists():
-        app.mount("/", StaticFiles(directory=settings.WEB_DIR, html=True), name="web")
+        app.mount("/", NoCacheStaticFiles(directory=settings.WEB_DIR, html=True), name="web")
     return app
 
