@@ -1,0 +1,1572 @@
+{
+  "generated_from": "data/candy.parquet",
+  "products": [
+    {
+      "aisle": "B3",
+      "allergens": [
+        "en:milk",
+        "en:nuts",
+        "en:peanuts",
+        "en:soybeans"
+      ],
+      "brand": "Chocolart",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Avellanas con chocolate con leche",
+      "ingredients": "COBERTURA DE CHOCOLATE CON LECHE (AZ\u00daCAR; MANTECA DE CACAO; LICOR DE CACAO: LECHE EN POLVO DESCREMADA: LECHE EN POLVO ENTERA; EMULSIONANTES: LECITINA DE SOJA (INS 322), POLIGLICEROL POLIRRICINOLEATO (INS 476); AROMATIZANTE: ESENCIA NATURAL DE VAINILLA): AVELLANAS: ESTABILIZANTE: GOMA ARABIGA (INS 414). CONTIENE LECHE, AVELLANA Y DERIVADOS DE SOJA. PUEDE CONTENER MANI, ALMENDRAS Y DERIVADOS DE TRIGO Y AVENA.",
+      "labels": [
+        "es:sistema-de-etiquetado-frontal-de-alimentos-y-bebidas",
+        "es:exceso-azucares",
+        "es:exceso-calorias",
+        "es:exceso-grasas-saturadas",
+        "es:exceso-grasas-totales"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 44.0,
+        "energy_kcal_100g": 584.0,
+        "fat_100g": 40.8,
+        "proteins_100g": 9.2,
+        "salt_100g": 0.18,
+        "saturated_fat_100g": 15.2,
+        "sugars_100g": 40.0
+      },
+      "pickup_available": false,
+      "price_cents": 429,
+      "product_id": "7798136347559",
+      "stock_quantity": 30,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [
+        "en:gluten",
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "wednesday"
+        ],
+        "batch_label": "paused; last known wednesday tempering run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "B4",
+      "allergens": [
+        "en:milk",
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "brand": "Bel & Bio",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Belgische Pralinen, Schokolade",
+      "ingredients": "Profissim nature Kompostbeutel 10 Lite feuchtigkeitsabweisend 100% Recycling-P",
+      "labels": [
+        "en:fair-trade",
+        "en:no-gluten",
+        "en:organic",
+        "en:eu-organic",
+        "en:fairtrade-international",
+        "en:be-bio-01",
+        "en:fsc",
+        "en:green-dot",
+        "en:made-in-belgium"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 42.5,
+        "energy_kcal_100g": 564.0,
+        "fat_100g": 39.9,
+        "proteins_100g": 6.2,
+        "salt_100g": 0.13,
+        "saturated_fat_100g": 20.9,
+        "sugars_100g": 40.2
+      },
+      "pickup_available": true,
+      "price_cents": 269,
+      "product_id": "5425007881899",
+      "stock_quantity": 29,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:cardboard",
+          "en:paperboard"
+        ]
+      },
+      "traces": [
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "wednesday"
+        ],
+        "batch_label": "wednesday tempering batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "B2",
+      "allergens": [
+        "en:eggs",
+        "en:gluten",
+        "en:milk",
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "brand": "Ben & Jerry's",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Ben & Jerry's Glace Pot Mini The Topped Cool-lection",
+      "ingredients": "Sucre, eau, CR\u00c8ME (19%), LAIT concentr\u00e9 \u00e9cr\u00e9m\u00e9, farine de BL\u00c9, huiles v\u00e9g\u00e9tales (coco, soja, tournesol), LAIT en poudre \u00e9cr\u00e9m\u00e9, jaune d'\u0152UF\u00b9, BEURRE, p\u00e2te de NOISETTE, cacao en poudre, cacao maigre en poudre, sel, \u0152UF\u00b9, \u00e9mulsifiant (l\u00e9cithine de SOJA), poudre \u00e0 lever (carbonate acide de sodium), extrait de vanille, ar\u00f4me naturel, stabilisants (gomme guar, carragh\u00e9nanes), correcteur d'acidit\u00e9 (acide citrique). Peut contenir: autres fruits \u00e0 coque. \u00b9\u0153ufs de poules \u00e9lev\u00e9es en plein air. Ingr\u00e9dients conformes aux standards du commerce \u00e9quitable Fairtrade: sucre, cacao, vanille (23% du poids total)F.",
+      "labels": [
+        "en:fair-trade",
+        "en:fairtrade-international",
+        "en:green-dot",
+        "fr:fair-trade-usa"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 22.0,
+        "energy_kcal_100g": 231.0,
+        "fat_100g": 14.0,
+        "proteins_100g": 3.2,
+        "salt_100g": 0.35,
+        "saturated_fat_100g": 7.4,
+        "sugars_100g": 20.0
+      },
+      "pickup_available": true,
+      "price_cents": 309,
+      "product_id": "8711327321410",
+      "stock_quantity": 18,
+      "sustainability": {
+        "nutriscore_grade": "d",
+        "packaging_tags": [
+          "en:pot",
+          "en:box"
+        ]
+      },
+      "traces": [
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "monthly",
+        "made_on": [
+          "tuesday"
+        ],
+        "monthly_rule": {
+          "ordinal": "second",
+          "weekday": "tuesday"
+        },
+        "batch_label": "second tuesday ganache drop",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C1",
+      "allergens": [
+        "en:apple"
+      ],
+      "brand": "B\u00e4ren Company",
+      "category": "gummies",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Berlin Bio-fruit gums",
+      "ingredients": "glucose syrup, sugar, water gelatine, natural flavouring, acid: citric acid; plant extracts (safflower, alga, pumpkin, apple, carrot, black currant, elder), glazing agent: carnauba wax",
+      "labels": [
+        "en:organic",
+        "en:eu-organic",
+        "en:de-oko-007",
+        "en:made-in-germany"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 82.0,
+        "energy_kcal_100g": 352.9,
+        "fat_100g": 0.5,
+        "proteins_100g": 5.1,
+        "salt_100g": 0.16,
+        "saturated_fat_100g": 0.3,
+        "sugars_100g": 67.0
+      },
+      "pickup_available": true,
+      "price_cents": 469,
+      "product_id": "4250655269086",
+      "stock_quantity": 9,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:plastic",
+          "en:bag"
+        ]
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "saturday"
+        ],
+        "batch_label": "saturday gel-set batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "G4",
+      "allergens": [],
+      "brand": "Sainte Lucie",
+      "category": "caramel",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "CARAMEL LIQUIDE NATURE",
+      "ingredients": "Sirop de glucose-fructose caram\u00e9lis\u00e9, sucre caram\u00e9lis\u00e9, eau",
+      "labels": [
+        "en:nutriscore",
+        "en:nutriscore-grade-d",
+        "fr:triman"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 75.0,
+        "energy_kcal_100g": 300.0,
+        "fat_100g": 0.0,
+        "proteins_100g": 0.0,
+        "salt_100g": 0.01,
+        "saturated_fat_100g": 0.0,
+        "sugars_100g": 75.0
+      },
+      "pickup_available": true,
+      "price_cents": 339,
+      "product_id": "3162050007228",
+      "stock_quantity": 7,
+      "sustainability": {
+        "nutriscore_grade": "not-applicable",
+        "packaging_tags": [
+          "en:plastic",
+          "en:bottle",
+          "fr:bouteille-en-plastique"
+        ]
+      },
+      "traces": [
+        "en:gluten",
+        "en:sulphur-dioxide-and-sulphites"
+      ],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "butter-pull daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "G3",
+      "allergens": [
+        "en:milk",
+        "en:peanuts",
+        "en:soybeans"
+      ],
+      "brand": "Crunch 'n Munch",
+      "category": "caramel",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Caramel Popcorn with Peanuts",
+      "ingredients": "Sugars (corn syrup, sugar), Popcorn, Peanuts, Canola oil, Soybean oil, Butter, Soy lecithin, Salt, Baking soda",
+      "labels": [
+        "en:no-gluten",
+        "en:kosher",
+        "en:no-artificial-flavors",
+        "en:source-of-fibre",
+        "en:no-artificial-colors",
+        "en:no-artificial-colours-or-flavours",
+        "en:organized-kashrut-kosher"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 72.73,
+        "energy_kcal_100g": 474.75,
+        "fat_100g": 18.18,
+        "proteins_100g": 6.06,
+        "salt_100g": 1.16,
+        "saturated_fat_100g": 2.02,
+        "sugars_100g": 42.42
+      },
+      "pickup_available": true,
+      "price_cents": 569,
+      "product_id": "0064144001033",
+      "stock_quantity": 25,
+      "sustainability": {
+        "environmental_score_grade": "b",
+        "environmental_score_score": 74,
+        "nutriscore_grade": "e"
+      },
+      "traces": [
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "popcorn-glaze daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "B2",
+      "allergens": [
+        "en:milk"
+      ],
+      "brand": "Plus",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Chocoladehagelslag puur",
+      "ingredients": "Suiker, magere cacaopoeder, cacaomassa, cacaoboter, emulgator: raapzaadlecithine, glansmiddel: Arabische gom, volle _MELK_POEDER,",
+      "labels": [
+        "en:fair-trade",
+        "en:no-gluten",
+        "en:fairtrade-international",
+        "en:fairtrade-cocoa",
+        "en:fsc",
+        "en:fsc-mix"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 67.8,
+        "energy_kcal_100g": 443.0,
+        "fat_100g": 15.5,
+        "proteins_100g": 4.8,
+        "salt_100g": 0.01,
+        "saturated_fat_100g": 5.5,
+        "sugars_100g": 65.8
+      },
+      "pickup_available": true,
+      "price_cents": 199,
+      "product_id": "8710624382230",
+      "stock_quantity": 8,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:cardboard",
+          "en:box"
+        ]
+      },
+      "traces": [
+        "en:gluten"
+      ],
+      "availability": {
+        "cadence": "monthly",
+        "made_on": [
+          "thursday"
+        ],
+        "monthly_rule": {
+          "ordinal": "third",
+          "weekday": "thursday"
+        },
+        "batch_label": "third thursday wrapping drop",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A1",
+      "allergens": [
+        "en:nuts",
+        "en:nuts"
+      ],
+      "brand": "Alter eco",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Chocolat Noir \u00c9clats D'Amandes Bio & \u00e9quitable",
+      "ingredients": "P\u00e2te de cacao (P\u00e9rou), sucre de canne, _\u00e9clats d'amandes_ (12%), beurre de cacao, gousse de vanille. Cacao : 60% minimum. \u00b7 100% des ingr\u00e9dients agricoles sont issus de l'agriculture biologique. Ingr\u00e9dients issus du commerce \u00e9quitable certifi\u00e9s Fairtrade / Max Havelaar : sucre, cacao et vanille (88% du poids total).",
+      "labels": [
+        "en:fair-trade",
+        "en:organic",
+        "en:eu-organic",
+        "en:fairtrade-international",
+        "en:carbon-footprint",
+        "en:ch-bio-006",
+        "en:fsc",
+        "en:fsc-mix",
+        "en:max-havelaar",
+        "fr:ab-agriculture-biologique",
+        "fr:fairtraide",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint",
+        "en:carbon-footprint"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 48.8,
+        "energy_kcal_100g": 558.0,
+        "fat_100g": 40.6,
+        "proteins_100g": 6.9,
+        "salt_100g": 0.0,
+        "saturated_fat_100g": 21.5,
+        "sugars_100g": 37.2
+      },
+      "pickup_available": false,
+      "price_cents": 519,
+      "product_id": "3700214617410",
+      "stock_quantity": 27,
+      "sustainability": {
+        "environmental_score_grade": "c",
+        "environmental_score_score": 55,
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:metal",
+          "en:recyclable-metals",
+          "en:aluminium",
+          "en:cardboard"
+        ]
+      },
+      "traces": [
+        "en:gluten",
+        "en:milk",
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "friday"
+        ],
+        "batch_label": "paused; last known friday bonbon-fill run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "B4",
+      "allergens": [
+        "en:nuts",
+        "en:sesame-seeds"
+      ],
+      "brand": "Natts",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": false,
+        "trace_data_available": true
+      },
+      "display_name": "Chocolate & Caramel Squares",
+      "ingredients": "Dattes 43%, farine d'avoine sans gluten, chocolat de couverture noir 12% (p\u00e2te de cacao, sucre, poudre de cacao d\u00e9graiss\u00e9e, \u00e9mulsifiant: lecithine de tournesol), sirop d'\u00e9rable, huile de coco non hydrog\u00e9n\u00e9e, oligofructose, NOISETTES 2.7%, tahin (S\u00c9SAME), beurre de cacao, sel. Malgr\u00e9 tout le soin apport\u00e9 \u00e0 son \u00e9laboration, ce produit peut contenir des noyaux, des fragments de noyaux et des fragments de coques. Peut contenir des traces d'autres fruits \u00e0 coque. Produit d\u00e9congel\u00e9, ne pas recongeler.",
+      "labels": [
+        "en:vegetarian",
+        "en:no-gluten",
+        "en:vegan",
+        "en:do-not-freeze-again",
+        "en:unfrozen"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 51.0,
+        "energy_kcal_100g": 395.0,
+        "fat_100g": 18.0,
+        "proteins_100g": 6.1,
+        "saturated_fat_100g": 8.6,
+        "sugars_100g": 33.0
+      },
+      "pickup_available": true,
+      "price_cents": 589,
+      "product_id": "5407005642153",
+      "stock_quantity": 28,
+      "sustainability": {},
+      "traces": [
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "tempering daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A3",
+      "allergens": [
+        "en:milk",
+        "en:soybeans"
+      ],
+      "brand": "Breick",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": false,
+        "trace_data_available": true
+      },
+      "display_name": "Chocolate Blanco Sin Az\u00facar",
+      "ingredients": "MALTITOL, MANTECA DE CACAO, LECHE ENTERA EN POLVO, EMULSIONANTE (LECITINA DE SOYA), SABORIZANTE NATURAL (VAINILLA).",
+      "labels": [
+        "en:low-or-no-sugar",
+        "en:no-gluten",
+        "en:no-sugar",
+        "es:hecho-en-bolivia"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 49.0,
+        "energy_kcal_100g": 562.0,
+        "fat_100g": 35.7,
+        "proteins_100g": 11.7,
+        "sugars_100g": 7.0
+      },
+      "pickup_available": true,
+      "price_cents": 589,
+      "product_id": "7771717001231",
+      "stock_quantity": 4,
+      "sustainability": {},
+      "traces": [],
+      "availability": {
+        "cadence": "monthly",
+        "made_on": [
+          "wednesday"
+        ],
+        "monthly_rule": {
+          "ordinal": "third",
+          "weekday": "wednesday"
+        },
+        "batch_label": "third wednesday crunch-set drop",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "G4",
+      "allergens": [
+        "en:peanuts"
+      ],
+      "brand": "Dave & Jon's",
+      "category": "caramel",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Dates salted caramel peanuts",
+      "ingredients": "Dates, _peanuts_ 20%, vegetable oil (coconut, shea), salt, flavor.",
+      "labels": [
+        "en:vegetarian",
+        "en:source-of-fibre",
+        "en:vegan",
+        "en:green-dot",
+        "en:high-fibres",
+        "en:iron-source",
+        "en:no-added-sugar",
+        "en:no-palm-oil",
+        "en:rich-in-potassium"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 59.7,
+        "energy_kcal_100g": 389.0,
+        "fat_100g": 12.3,
+        "proteins_100g": 6.6,
+        "salt_100g": 0.2,
+        "saturated_fat_100g": 3.5,
+        "sugars_100g": 45.7
+      },
+      "pickup_available": true,
+      "price_cents": 589,
+      "product_id": "7350054795630",
+      "stock_quantity": 26,
+      "sustainability": {
+        "nutriscore_grade": "d"
+      },
+      "traces": [
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "tuesday"
+        ],
+        "batch_label": "tuesday popcorn-glaze batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "E3",
+      "allergens": [
+        "en:nuts",
+        "en:peanuts"
+      ],
+      "brand": "Ma\u00eetre Prunille",
+      "category": "gum",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Doumix Amandes Caramel",
+      "ingredients": "Arachide d\u00e9cortiqu\u00e9e grill\u00e9e 30%, raisin sultanine 30% (raisin, huile de coton), pruneau g\u00e9lifi\u00e9 20% (jus de pruneau concentr\u00e9, pur\u00e9e de pruneau, fibre v\u00e9g\u00e9tale, agent g\u00e9lifiant: pectine, ar\u00f4me naturel, jus de citron concentr\u00e9), amande caram\u00e9lis\u00e9e 10% (amande, sucre, sirop de glucose, miel), ananas d\u00e9shydrat\u00e9 sucr\u00e9 10% (ananas, sucre, acidifiant: acide citrique, antioxydant: disulfite de sodium).",
+      "labels": [
+        "en:nutriscore",
+        "en:nutriscore-grade-b"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 44.0,
+        "energy_kcal_100g": 243.0,
+        "fat_100g": 5.2,
+        "proteins_100g": 3.2,
+        "salt_100g": 0.24,
+        "saturated_fat_100g": 0.5,
+        "sugars_100g": 37.0
+      },
+      "pickup_available": true,
+      "price_cents": 569,
+      "product_id": "3502490258895",
+      "stock_quantity": 9,
+      "sustainability": {
+        "environmental_score_grade": "e",
+        "environmental_score_score": 25,
+        "nutriscore_grade": "c"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "tuesday"
+        ],
+        "batch_label": "tuesday cooling-rack batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A1",
+      "allergens": [
+        "en:gluten",
+        "en:milk"
+      ],
+      "brand": "Vivani",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Edel Bitter Cranberry 70% Ecuador-Caribe",
+      "ingredients": "Kakaomasse*, Roh-Rohrzucker, Kakaobutter*, Cranberry St\u00fcckchen* 2,5 %.",
+      "labels": [
+        "en:vegetarian",
+        "en:organic",
+        "en:eu-organic",
+        "en:vegan",
+        "en:de-oko-013",
+        "en:eac",
+        "en:fsc",
+        "en:fsc-mix",
+        "en:green-dot",
+        "en:sustainable-packaging"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 33.1,
+        "energy_kcal_100g": 584.0,
+        "fat_100g": 44.8,
+        "proteins_100g": 6.5,
+        "salt_100g": 0.01,
+        "saturated_fat_100g": 28.1,
+        "sugars_100g": 28.1
+      },
+      "pickup_available": true,
+      "price_cents": 269,
+      "product_id": "4044889002119",
+      "stock_quantity": 9,
+      "sustainability": {
+        "environmental_score_grade": "d",
+        "environmental_score_score": 36,
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "de:green-dot",
+          "de:product",
+          "en:compostable-foil",
+          "en:sustainable-packaging",
+          "fr:etui-papier",
+          "fr:etui-plastique"
+        ]
+      },
+      "traces": [
+        "en:gluten",
+        "en:milk",
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "monthly",
+        "made_on": [
+          "friday"
+        ],
+        "monthly_rule": {
+          "ordinal": "third",
+          "weekday": "friday"
+        },
+        "batch_label": "third friday bonbon-fill drop",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C3",
+      "allergens": [],
+      "brand": "Alnatura",
+      "category": "gummies",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Gummib\u00e4ren Mix",
+      "ingredients": "Glukosesirup*, R\u00fcbenzucker*, Schweinegelatine*, Zitronensaftkonzentrat* 4,7 %, Himbeerpulver* 2,2 %, Schwarzes Johannisbeersaftkonzentrat* 0,5 %, Aroniasaftkonzentrat* 0,2 %, Erdbeersaftkonzentrat* 0,2 %, Granatapfelsaftkonzentrat* 0,2 %, Holunderbeersaftkonzentrat* 0,5 %, \u00dcberzugsmittel: Carnaubawachs* * aus biologischer Landwirtschaft.",
+      "labels": [
+        "en:organic",
+        "en:eu-organic",
+        "en:at-bio-901",
+        "en:no-flavors",
+        "de:bio-label-german"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 76.8,
+        "energy_kcal_100g": 331.0,
+        "fat_100g": 0.5,
+        "proteins_100g": 6.3,
+        "salt_100g": 10.0,
+        "saturated_fat_100g": 0.2,
+        "sugars_100g": 47.0
+      },
+      "pickup_available": false,
+      "price_cents": 629,
+      "product_id": "4104420141421",
+      "stock_quantity": 0,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "wednesday"
+        ],
+        "batch_label": "paused; last known wednesday fruit-pour run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C4",
+      "allergens": [
+        "en:gluten"
+      ],
+      "brand": "Hitschler",
+      "category": "gummies",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Hitschler Bunte Schn\u00fcre",
+      "ingredients": "Glukose-Fruktose-Sirup, Weizenmehl, Zucker, Dextrose, Palm\u00f6l, S\u00e4uerungsmittel: Citronens\u00e4ure, Aroma, Frucht - und Pflanzenkonzentrate: Apfel, Radieschen, K\u00fcrbis, Tomate, Farbstoffe: Kurkumin, Patentblau V, Brillantblau FCF, Antioxidationsmittel Ascorbins\u00e4ure, E 306",
+      "labels": [
+        "en:vegetarian",
+        "en:vegan"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 79.0,
+        "energy_kcal_100g": 363.0,
+        "fat_100g": 3.0,
+        "proteins_100g": 3.3,
+        "salt_100g": 0.05,
+        "saturated_fat_100g": 1.5,
+        "sugars_100g": 52.0
+      },
+      "pickup_available": true,
+      "price_cents": 479,
+      "product_id": "4003840008188",
+      "stock_quantity": 5,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:plastic"
+        ]
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "thursday"
+        ],
+        "batch_label": "thursday cord-cut batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A1",
+      "allergens": [
+        "en:eggs",
+        "en:gluten",
+        "en:milk"
+      ],
+      "brand": "Edeka",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": false,
+        "trace_data_available": true
+      },
+      "display_name": "Mini Schoko K\u00fcsse",
+      "ingredients": "Schaumf\u00fcllung (Glukose-Fruktose-Sirup, Wasser, Feuchthaltemittel: Sorbit; H\u00fchnertrockenei - eiweiss, Speisesalz, nat\u00fcrliches Aroma), 21% Zartbitterschokolade (Zucker, Kakaomasse, Kakaobutter, Emulgator: Lecithine, E476; nat\u00fcrliches Aroma), 10,5% Milchschokolade (Zucker, Kakaobutter, Sahnepulver, Kakaomasse, Magermilchpulver, S\u00fc\u00dfmolkenpulver, Emulgator: Lecithine, E476; nat\u00fcrliches Aroma), 10,5% wei\u00dfe Schokolade (Zucker, Kakaobutter, S\u00fc\u00dfmolkenpulver, Vollmilchpulver, Magermilchpulver, Milchfett, Emulgator: Lecithine, E476; nat\u00fcrliches Aroma), Waffel (Weizenmehl, Palm\u00f6l, Emulgator: Lecithine; Backtriebmittel: Natriumcarbonate; Speisesalz). Kann Spuren von Soja und Schalenfr\u00fcchten enthalten. **Rainforest Alliance-zertifiziert",
+      "labels": [
+        "en:sustainable-farming",
+        "en:fsc",
+        "en:rainforest-alliance",
+        "en:utz-certified",
+        "en:utz-certified-cocoa"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 65.8,
+        "energy_kcal_100g": 419.0,
+        "fat_100g": 15.3,
+        "proteins_100g": 3.7,
+        "salt_100g": 0.2,
+        "sugars_100g": 51.6
+      },
+      "pickup_available": true,
+      "price_cents": 229,
+      "product_id": "4311501606490",
+      "stock_quantity": 21,
+      "sustainability": {},
+      "traces": [
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "availability": {
+        "cadence": "monthly",
+        "made_on": [
+          "thursday"
+        ],
+        "monthly_rule": {
+          "ordinal": "fourth",
+          "weekday": "thursday"
+        },
+        "batch_label": "fourth thursday crunch-set drop",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A1",
+      "allergens": [
+        "en:sesame-seeds"
+      ],
+      "brand": "Dardenne",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Noir 100% dattes graines de courge et s\u00e9same toast\u00e9",
+      "ingredients": "Masse de cacao*\u00b2, dattes* (25%), beurre de cacao*\u00b2, graine de courge (8%), _s\u00e9same_* toast\u00e9 (2%). Cacao: 100%. *ingr\u00e9dients issus de l'agriculture biologique. \u00b2issus du commerce \u00e9quitable.",
+      "labels": [
+        "en:fair-trade",
+        "en:no-gluten",
+        "en:organic",
+        "en:vegetarian",
+        "en:eu-organic",
+        "en:fairtrade-international",
+        "en:non-eu-agriculture",
+        "en:vegan",
+        "en:artisanal-production",
+        "en:eu-agriculture",
+        "en:eu-non-eu-agriculture",
+        "en:fr-bio-01",
+        "en:made-in-france",
+        "en:no-added-sugar",
+        "en:no-lactose",
+        "en:no-lecithine",
+        "en:no-soja-lecithine",
+        "en:pure-cocoa-butter",
+        "en:the-vegan-society",
+        "fr:ab-agriculture-biologique",
+        "fr:entreprise-du-patrimoine-vivant",
+        "it:vegan-cert",
+        "fr:sans-matiere-d-origine-animale"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 23.0,
+        "energy_kcal_100g": 558.0,
+        "fat_100g": 44.0,
+        "proteins_100g": 10.0,
+        "salt_100g": 0.15,
+        "saturated_fat_100g": 24.0,
+        "sugars_100g": 15.0
+      },
+      "pickup_available": true,
+      "price_cents": 439,
+      "product_id": "3258590002059",
+      "stock_quantity": 26,
+      "sustainability": {
+        "environmental_score_grade": "c",
+        "environmental_score_score": 51,
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:paper",
+          "en:dry",
+          "fr:feuille-aluminium"
+        ]
+      },
+      "traces": [
+        "en:milk",
+        "en:nuts",
+        "en:peanuts"
+      ],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "saturday"
+        ],
+        "batch_label": "saturday crunch-set batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C4",
+      "allergens": [],
+      "brand": "SOLELY",
+      "category": "gummies",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "organic MANGO & STRAWBERRY FRUIT GUMMIES",
+      "ingredients": "ORGANIC MANGO,, ORGANIC STRAWBERRY.",
+      "labels": [
+        "en:organic",
+        "en:kosher",
+        "en:usda-organic",
+        "en:orthodox-union-kosher"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 70.0,
+        "energy_kcal_100g": 300.0,
+        "fat_100g": 0.0,
+        "proteins_100g": 5.0,
+        "salt_100g": 0.0,
+        "sugars_100g": 35.0
+      },
+      "pickup_available": false,
+      "price_cents": 249,
+      "product_id": "0850052997601",
+      "stock_quantity": 27,
+      "sustainability": {
+        "nutriscore_grade": "c"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "sunday"
+        ],
+        "batch_label": "paused; last known sunday cord-cut run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A4",
+      "allergens": [
+        "en:gluten"
+      ],
+      "brand": "Kaoka",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": false,
+        "trace_data_available": true
+      },
+      "display_name": "Quinoa croustillant et caram\u00e9lis\u00e9",
+      "ingredients": "P\u00e2te de cac\u00e3o R\u00e9p. Dominicaine*(1), - sucre de canne blond*) - beurre de cacao \u00c9quateur et/ou P\u00e9rou et/ou R\u00e9p. Dominicaine et/ou S\u00e3o Tom\u00e9*(12) billettes au quinoa caram\u00e9lis\u00e9es* 8% (quinoa* 3%, riz*, avoine* (gluten), sucre de canne*, miel*, caramel*) Sans l\u00e9cithines *Ingr\u00e9dients agricoles issus de l'agriculture biologique. (92% du total des ingr\u00e9dients d'origine agricole sont issus du Commerce \u00c9quitable contr\u00f4l\u00e9 selon le r\u00e9f\u00e9rentiel FiABLE. Plus d'informations sur www.BIOPARTENAIRE.com. Peut contenir du lait et des fruits \u00e0 coque. (2)Proportion de nos origines variable en fonction des r\u00e9coltes. GARANTISANS MASS BALANCE:",
+      "labels": [
+        "en:fair-trade",
+        "en:organic",
+        "en:made-in-france",
+        "en:no-lecithine"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 38.0,
+        "energy_kcal_100g": 557.0,
+        "fat_100g": 39.0,
+        "proteins_100g": 8.5,
+        "saturated_fat_100g": 24.0,
+        "sugars_100g": 29.0
+      },
+      "pickup_available": false,
+      "price_cents": 639,
+      "product_id": "3477730001794",
+      "stock_quantity": 31,
+      "sustainability": {},
+      "traces": [
+        "en:milk",
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "friday"
+        ],
+        "batch_label": "paused; last known friday small-batch run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "B2",
+      "allergens": [
+        "en:milk",
+        "en:nuts"
+      ],
+      "brand": "U",
+      "category": "chocolate",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Sachet petits oeufs chocolat lait pralin\u00e9 - 180g",
+      "ingredients": "Sucre, pralin\u00e9 23% (sucre, p\u00e2te de NOISETTES), beurre de cacao*, LAIT entier en poudre, LAIT \u00e9cr\u00e9m\u00e9 en poudre, p\u00e2te de cacao*, mati\u00e8re grasse de LAIT anhydre, LACTOSE, cacao* maigre en poudre, \u00e9mulsifiant : l\u00e9cithines, ar\u00f4me naturel, ar\u00f4me naturel de vanille. traces \u00e9ventuelles de c\u00e9r\u00e9ales contenant du gluten et d'autres fruits \u00e0 coque. *certifi\u00e9 rainforest alliance. plus d'information sur ra.org",
+      "labels": [
+        "en:nutriscore",
+        "en:nutriscore-grade-e",
+        "en:rainforest-alliance",
+        "en:transformed-in-france"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 57.0,
+        "energy_kcal_100g": 539.0,
+        "fat_100g": 31.0,
+        "proteins_100g": 6.8,
+        "salt_100g": 0.11,
+        "saturated_fat_100g": 15.0,
+        "sugars_100g": 56.0
+      },
+      "pickup_available": false,
+      "price_cents": 349,
+      "product_id": "3256220203999",
+      "stock_quantity": 30,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [
+        "en:gluten",
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "monday"
+        ],
+        "batch_label": "paused; last known monday wrapping run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C4",
+      "allergens": [
+        "en:milk",
+        "en:nuts",
+        "en:soybeans",
+        "de:cranberries",
+        "de:pekannusskerne"
+      ],
+      "brand": "Seeberger",
+      "category": "gummies",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Schoko-Mix mit Pekann\u00fcssen",
+      "ingredients": "Vollmilchluftschokolade \u00fcberzogen mit Tapiokast\u00e4rke und Gummi arabicum (25 %) (Zucker, _Vollmilchpulver_, Kakaobutter, Kakaomasse, _S\u00fc\u00dfmolkenpulver_, Emulgator: _Sojalecithine_; \u00dcberzugsmittel: Gummi arabicum; Tapiokast\u00e4rke), _Cashewkerne_, _Pekannusskerne_ (15 %), _Cranberries_ (12 %), Zucker, Kirschen (11%), Sonnenblumen\u00f6l.",
+      "labels": [
+        "en:made-in-germany"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 48.0,
+        "energy_kcal_100g": 515.0,
+        "fat_100g": 31.0,
+        "proteins_100g": 8.9,
+        "salt_100g": 0.07,
+        "saturated_fat_100g": 8.4,
+        "sugars_100g": 37.0
+      },
+      "pickup_available": true,
+      "price_cents": 289,
+      "product_id": "4008258157008",
+      "stock_quantity": 21,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:plastic"
+        ]
+      },
+      "traces": [
+        "en:nuts",
+        "en:peanuts"
+      ],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "wednesday"
+        ],
+        "batch_label": "wednesday sugar-sand batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C3",
+      "allergens": [
+        "en:gelatin"
+      ],
+      "brand": "Ferrara Candy Company",
+      "category": "sour candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Sour Brite Nite Crawlers Minis",
+      "ingredients": "CORN SYRUP, SUGAR, GELATIN, MODIFIED FOOD STARCH (CORN), FUMARIC ACID, LACTIC ACID, CITRIC ACID, SODIUM CITRATE, CALCIUM LACTATE, SODIUM LACTATE, NATURAL AND ARTIFICIAL FLAVORS, TITANIUM DIOXIDE [COLOR], YELLOW 5, RED 40, YELLOW 6, BLUE 1.",
+      "labels": [],
+      "nutrition": {
+        "carbohydrates_100g": 194.0,
+        "energy_kcal_100g": 825.0,
+        "fat_100g": 0.0,
+        "proteins_100g": 12.5,
+        "salt_100g": 0.0,
+        "saturated_fat_100g": 0.0,
+        "sugars_100g": 112.0
+      },
+      "pickup_available": true,
+      "price_cents": 519,
+      "product_id": "0041420214936",
+      "stock_quantity": 26,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "crawler-cut daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C4",
+      "allergens": [
+        "en:gelatin"
+      ],
+      "brand": "Gold Emblem",
+      "category": "sour candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Sour Neon Crawlers",
+      "ingredients": "CORN SYRUP, SUGAR, GELATIN, LACTIC ACID, CITRIC ACID, NATURAL AND ARTIFICIAL FLAVORS, PECTIN SORBITOL, FUMARIC ACID, TITANIUM DIOXIDE, ARTIFICIAL COLORS YELLOW 5, YELLOW 6, BLUE 1, RED 40.",
+      "labels": [],
+      "nutrition": {
+        "carbohydrates_100g": 188.0,
+        "energy_kcal_100g": 800.0,
+        "fat_100g": 0.0,
+        "proteins_100g": 12.5,
+        "salt_100g": 0.0,
+        "saturated_fat_100g": 0.0,
+        "sugars_100g": 125.0
+      },
+      "pickup_available": true,
+      "price_cents": 459,
+      "product_id": "0050428370162",
+      "stock_quantity": 25,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "saturday"
+        ],
+        "batch_label": "saturday rope-pull batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "C4",
+      "allergens": [
+        "en:gluten"
+      ],
+      "brand": "Paskesz",
+      "category": "sour candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Sour Sticks",
+      "ingredients": "INGREDIENTS; SUGAR, GLUCOSE-FRUCTOSE SYRUP (HIGH FRUCTOSE WHEAT SYRUP), WHEAT FLOUR, ACIDS (MALIC ACID, CITRIC ACID), DEXTROSE, VEGETABLE OIL (PALM OIL), ARTIFICIAL FLAVOR, ARTIFICIAL COLOR (E102+E133) ( ALSO NAMED: TARTRAZINE + BRILLIANT BLUE FCF OR FD&C YELLOW 5+FD&C BLUE1), ANTIOXIDANTS (ASCORBIC ACID, TOCOPHEROL RICH EXTRACTS). (E102 MAY HAVE AN ADVERSE AFFECT ON ACTIVITY AND ATTENTION AN CHILDREN). BEST BEFORE...(SEE PRINT)",
+      "labels": [
+        "en:kosher",
+        "en:green-dot"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 160.0,
+        "energy_kcal_100g": 696.0,
+        "fat_100g": 4.4,
+        "proteins_100g": 4.0,
+        "salt_100g": 0.08,
+        "saturated_fat_100g": 2.6,
+        "sugars_100g": 120.0
+      },
+      "pickup_available": true,
+      "price_cents": 579,
+      "product_id": "0025675120044",
+      "stock_quantity": 30,
+      "sustainability": {
+        "nutriscore_grade": "e"
+      },
+      "traces": [],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "tuesday"
+        ],
+        "batch_label": "tuesday citrus-blast batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A4",
+      "allergens": [
+        "en:eggs"
+      ],
+      "brand": "Ivoria",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Tablette BIO d\u00e9gustation - Chocolat noir P\u00e9rou 85% - 100g",
+      "ingredients": "P\u00e2te de cacao* du P\u00e9rou, beurre de cacao* sucre*. Cacao: 85% minimum dans le chocolat noir. *Ingr\u00e9dients issus de l'agriculture biologique. Traces \u00e9ventuelles de fruits \u00e0 coque, c\u00e9r\u00e9ales contenant du gluten et lait.",
+      "labels": [
+        "en:fair-trade",
+        "en:organic",
+        "en:distributor-labels",
+        "en:eu-organic",
+        "en:fairtrade-international",
+        "en:non-eu-agriculture",
+        "en:fr-bio-01",
+        "en:fsc",
+        "en:fsc-mix",
+        "en:max-havelaar",
+        "en:nutriscore",
+        "en:nutriscore-grade-d",
+        "fr:ab-agriculture-biologique",
+        "fr:selection-intermarche",
+        "fr:triman",
+        "de:labels-von-distributoren"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 19.0,
+        "energy_kcal_100g": 637.0,
+        "fat_100g": 55.0,
+        "proteins_100g": 10.0,
+        "salt_100g": 0.0,
+        "saturated_fat_100g": 33.0,
+        "sugars_100g": 13.0
+      },
+      "pickup_available": false,
+      "price_cents": 339,
+      "product_id": "3250392556181",
+      "stock_quantity": 31,
+      "sustainability": {
+        "environmental_score_grade": "d",
+        "environmental_score_score": 37,
+        "nutriscore_grade": "d",
+        "packaging_tags": [
+          "en:cardboard",
+          "fr:etui-en-carton",
+          "fr:feuille-en-metal"
+        ]
+      },
+      "traces": [
+        "en:eggs",
+        "en:gluten",
+        "en:milk",
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "availability": {
+        "cadence": "paused",
+        "made_on": [
+          "tuesday"
+        ],
+        "batch_label": "paused; last known tuesday crunch-set run",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "G3",
+      "allergens": [
+        "en:milk"
+      ],
+      "brand": "Picard",
+      "category": "caramel",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Vanille - Caramel au beurre sal\u00e9",
+      "ingredients": "Lait entier (origine Belgique), caramel au beurre sal\u00e9 17,1% [caramel au beurre sal\u00e9 (sirop de glucose-fructose, sucre, cr\u00e8me (lait), lait concentr\u00e9 sucr\u00e9, beurre (lait), eau, beurre sal\u00e9 (lait), sel), stabilisant : pectines], cr\u00e8me fra\u00eeche \u00e9paisse 6,4 % (lait) , sucre, lait \u00e9cr\u00e9m\u00e9 en poudre, sirop de glucose en poudre, jaune d'\u00e6uf issu de poule \u00e9lev\u00e9e en plein air (liquide, pasteuris\u00e9), brisure au caramel enrob\u00e9e de beurre de cacao 2,7% [caramel aromatique au beurre et \u00e0 la cr\u00e8me (sucre, sirop de glucose, beurre (lait), cr\u00e8me (lait), eau), beurre de cacao], caramel 1,8% (sucre, eau), beurre (lait), \u00e9mulsifiant : mono - et diglyc\u00e9rides d'acides gras d'origine v\u00e9g\u00e9tale, \u00e9paississants (farine de graines de caroube, gomme guar), ar\u00f4me naturel de vanille 0,1%, sel, grains de vanille \u00e9puis\u00e9e. Produit \u00e9labor\u00e9 dans un atelier qui utilise : gluten, soja, fruits \u00e0 coque.",
+      "labels": [
+        "en:pasteurized"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 29.0,
+        "energy_kcal_100g": 211.0,
+        "fat_100g": 9.0,
+        "proteins_100g": 3.9,
+        "salt_100g": 0.25,
+        "saturated_fat_100g": 6.2,
+        "sugars_100g": 22.0
+      },
+      "pickup_available": true,
+      "price_cents": 209,
+      "product_id": "3270160841271",
+      "stock_quantity": 11,
+      "sustainability": {
+        "nutriscore_grade": "d",
+        "packaging_tags": [
+          "en:plastic"
+        ]
+      },
+      "traces": [
+        "en:eggs",
+        "en:milk",
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "salt-finish daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "G4",
+      "allergens": [
+        "en:milk",
+        "en:soybeans"
+      ],
+      "brand": "Werther's Original",
+      "category": "caramel",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "Werther's Original Popcorn Classic Caramel",
+      "ingredients": "sugar, corn, glucose syrup, butterfat, cream 6,7%, condensed sweet whey, butter, salt, cane sugar syrup, sunflower oil, emulsifier lecithins (soy), aroma,",
+      "labels": [
+        "en:made-in-germany",
+        "en:with-sunflower-oil"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 72.9,
+        "energy_kcal_100g": 456.0,
+        "fat_100g": 16.1,
+        "proteins_100g": 2.9,
+        "salt_100g": 1.28,
+        "saturated_fat_100g": 10.2,
+        "sugars_100g": 53.2
+      },
+      "pickup_available": true,
+      "price_cents": 259,
+      "product_id": "4014400925319",
+      "stock_quantity": 21,
+      "sustainability": {
+        "environmental_score_grade": "a",
+        "environmental_score_score": 79,
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:plastic"
+        ]
+      },
+      "traces": [
+        "en:gluten",
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "daily",
+        "made_on": [
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "batch_label": "butter-pull daily batch",
+        "pickup_window_days": 1
+      }
+    },
+    {
+      "aisle": "A3",
+      "allergens": [
+        "en:nuts",
+        "en:soybeans"
+      ],
+      "brand": "Italiamo",
+      "category": "candy",
+      "data_quality": {
+        "allergen_data_available": true,
+        "nutrition_data_available": true,
+        "sustainability_data_available": true,
+        "trace_data_available": true
+      },
+      "display_name": "\u010cokol\u00e1dov\u00e9 bonbony s l\u00edskoo\u0159\u00ed\u0161kovou n\u00e1pln\u00ed",
+      "ingredients": "Cukr, 30% j\u00e1dra l\u00edskov\u00fdch o\u0159ech\u016f, kakaov\u00e1 hmota*, kakaov\u00e9 m\u00e1slo*, emulg\u00e1tor: lecitiny (obsahuj\u00ed s\u00f3ju); p\u0159\u00edrodn\u00ed vanilkov\u00e9 aroma. *Certifikov\u00e1no Rainforest Alliance",
+      "labels": [
+        "en:vegetarian",
+        "en:sustainable-farming",
+        "en:vegan",
+        "en:rainforest-alliance",
+        "en:utz-certified",
+        "en:utz-certified-cocoa"
+      ],
+      "nutrition": {
+        "carbohydrates_100g": 46.6,
+        "energy_kcal_100g": 581.0,
+        "fat_100g": 40.1,
+        "proteins_100g": 5.7,
+        "salt_100g": 0.03,
+        "saturated_fat_100g": 15.4,
+        "sugars_100g": 44.4
+      },
+      "pickup_available": true,
+      "price_cents": 489,
+      "product_id": "20634223",
+      "stock_quantity": 26,
+      "sustainability": {
+        "nutriscore_grade": "e",
+        "packaging_tags": [
+          "en:plastic",
+          "en:pp-polypropylene"
+        ]
+      },
+      "traces": [
+        "en:nuts"
+      ],
+      "availability": {
+        "cadence": "weekly",
+        "made_on": [
+          "sunday"
+        ],
+        "batch_label": "sunday crunch-set batch",
+        "pickup_window_days": 1
+      }
+    }
+  ],
+  "selection": "Highest-scoring candy metadata records plus a few missing-allergen examples for compliance teaching."
+}

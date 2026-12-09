@@ -1,0 +1,28 @@
+{
+  "bookings": [
+    {
+      "order_id": "CS-91EC17744ABD",
+      "pickup_date": "2026-05-29",
+      "items": [
+        {
+          "product_id": "3270160841271",
+          "name": "Vanille - Caramel au beurre sal\u00e9",
+          "quantity": 1
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "order_id": "CS-C4458B2C6000",
+      "pickup_date": "2026-05-26",
+      "items": [
+        {
+          "product_id": "0025675120044",
+          "name": "Sour Sticks",
+          "quantity": 1
+        }
+      ],
+      "status": "confirmed"
+    }
+  ]
+}

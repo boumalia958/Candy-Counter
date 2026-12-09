@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Candy Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">🍬</span> Candy Counter</div>
+
+    <fieldset class="mode" id="mode" data-i18n-aria="mode_aria">
+      <legend class="sr" data-i18n="mode_legend">Mode</legend>
+      <label class="mode-opt" data-i18n-title="mode_workflow_title">
+        <input type="radio" name="mode" value="workflow" checked><span>Workflow</span>
+      </label>
+      <label class="mode-opt" data-i18n-title="mode_agentic_title">
+        <input type="radio" name="mode" value="agentic"><span>Agentic</span>
+      </label>
+    </fieldset>
+
+    <fieldset class="mode" id="lang" aria-label="Langue / Language">
+      <legend class="sr">Langue / Language</legend>
+      <label class="mode-opt"><input type="radio" name="lang" value="fr" checked><span>FR</span></label>
+      <label class="mode-opt"><input type="radio" name="lang" value="en"><span>EN</span></label>
+    </fieldset>
+
+    <button id="reset" class="ghost" type="button" data-i18n="reset">Nouvelle conversation</button>
+  </header>
+
+  <main class="layout">
+    <section class="chat" data-i18n-aria="chat_aria" aria-label="Conversation">
+      <div id="log" class="log" aria-live="polite"></div>
+      <form id="composer" class="composer" autocomplete="off">
+        <input id="message" type="text" maxlength="2000" required
+               data-i18n-placeholder="placeholder">
+        <button id="send" type="submit" data-i18n="send">Envoyer</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <section class="card-panel">
+        <h2 data-i18n="cart">Panier</h2>
+        <ul id="cart-lines" class="cart-lines"></ul>
+        <div class="total"><span data-i18n="total">Total</span><strong id="cart-total">0,00 €</strong></div>
+      </section>
+
+      <section class="card-panel">
+        <h2 data-i18n="pickup">Retrait en boutique</h2>
+        <label for="pickup-date" class="small" data-i18n="pickup_date">Date de retrait</label>
+        <div class="row">
+          <input id="pickup-date" type="date">
+          <button id="propose" type="button" data-i18n="prepare">Préparer</button>
+        </div>
+        <p class="hint" data-i18n="hint">Jusqu'à 14 jours. Les produits sont retirables le jour de leur lot ou le lendemain.</p>
+
+        <div id="recap" class="recap" hidden>
+          <h3 data-i18n="recap">Récapitulatif</h3>
+          <ul id="recap-lines"></ul>
+          <p><span data-i18n="recap_on">Retrait le</span> <strong id="recap-date"></strong> — <span data-i18n="recap_total">total</span> <strong id="recap-total"></strong></p>
+          <button id="confirm" class="primary" type="button" data-i18n="confirm">Confirmer la réservation</button>
+        </div>
+        <p id="order" class="order" hidden></p>
+      </section>
+    </aside>
+  </main>
+
+  <details id="trace-panel" class="trace">
+    <summary><span data-i18n="trace">Trace du dernier tour</span> <span id="trace-summary" class="muted"></span></summary>
+    <div class="trace-body">
+      <table>
+        <thead><tr><th>#</th><th data-i18n="th_event">Événement</th><th data-i18n="th_detail">Détail</th><th data-i18n="th_latency">Latence</th><th>Tokens</th></tr></thead>
+        <tbody id="trace-rows"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <script src="app.js"></script>
+</body>
+</html>
